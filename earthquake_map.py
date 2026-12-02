@@ -173,7 +173,7 @@ legend = """
 """
 quake_map.get_root().html.add_child(folium.Element(legend))
 
-
+folium.LayerControl().add_to(quake_map)
 # --- 5. Save ---------------------------------------------------------------
 quake_map.save("earthquakes.html")
 print("Saved earthquakes.html - open it in your browser!")
